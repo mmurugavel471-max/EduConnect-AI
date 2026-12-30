@@ -1,0 +1,38 @@
+.auth-loading,
+.dashboard-shell {
+  display: grid;
+  min-height: 100vh;
+  place-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  color: var(--ec-slate-950);
+  background: var(--ec-slate-100);
+}
+
+.auth-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-card {
+  width: min(100%, 34rem);
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid var(--ec-border-color);
+  border-radius: var(--ec-radius-xl);
+  background: var(--ec-white);
+  box-shadow: var(--ec-shadow-card);
+}
+
+.dashboard-eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--ec-purple-700);
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.dashboard-card h1 {
+  margin-bottom: 0.75rem;
+  text-transform: capitalize;
+}

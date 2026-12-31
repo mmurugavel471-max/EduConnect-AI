@@ -10,7 +10,14 @@ function AdminLayout({ children }) {
   const location = useLocation()
   const navigate = useNavigate()
   const isStudentPage = location.pathname === '/admin/students'
-  const currentSection = isStudentPage ? 'Students' : activeSection
+  const isTeacherPage = location.pathname === '/admin/teachers'
+  const isCoursePage = location.pathname === '/admin/courses'
+  const isBatchPage = location.pathname === '/admin/batches'
+  const isEnrollmentPage = location.pathname === '/admin/enrollments'
+  const isAttendancePage = location.pathname === '/admin/attendance'
+  const isAssignmentsPage = location.pathname === '/admin/assignments'
+  const isAnnouncementsPage = location.pathname === '/admin/announcements'
+  const currentSection = isStudentPage ? 'Students' : isTeacherPage ? 'Teachers' : isCoursePage ? 'Courses' : isBatchPage ? 'Batches' : isEnrollmentPage ? 'Enrollments' : isAttendancePage ? 'Attendance' : isAssignmentsPage ? 'Assignments' : isAnnouncementsPage ? 'Announcements' : activeSection
 
   function selectSection(section) {
     setSidebarOpen(false)
@@ -19,6 +26,20 @@ function AdminLayout({ children }) {
       navigate('/admin')
     } else if (section === 'Students') {
       navigate('/admin/students')
+    } else if (section === 'Teachers') {
+      navigate('/admin/teachers')
+    } else if (section === 'Courses') {
+      navigate('/admin/courses')
+    } else if (section === 'Batches') {
+      navigate('/admin/batches')
+    } else if (section === 'Enrollments') {
+      navigate('/admin/enrollments')
+    } else if (section === 'Attendance') {
+      navigate('/admin/attendance')
+    } else if (section === 'Assignments') {
+      navigate('/admin/assignments')
+    } else if (section === 'Announcements') {
+      navigate('/admin/announcements')
     } else {
       setActiveSection(section)
     }

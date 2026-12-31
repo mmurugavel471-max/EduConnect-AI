@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 
 const menuItems = [
   ['Overview', 'overview'], ['Students', 'students'], ['Teachers', 'teachers'], ['Courses', 'courses'],
-  ['Batches', 'batches'], ['Attendance', 'attendance'], ['Assignments', 'assignments'],
+  ['Batches', 'batches'], ['Enrollments', 'enrollments'], ['Attendance', 'attendance'], ['Assignments', 'assignments'],
   ['Announcements', 'announcements'], ['Reports', 'reports'], ['Settings', 'settings'],
 ]
 
@@ -14,6 +14,7 @@ function NavIcon({ name }) {
     teachers: <><circle cx="12" cy="8" r="3.5" /><path d="M5 20v-1.2a7 7 0 0 1 14 0V20M17 4l1.2-1.2M19 8h2" /><path d="M9.5 8h5M10 10.5h4" /></>,
     courses: <><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 1 4 16.5z" /><path d="M4 16.5A2.5 2.5 0 0 1 6.5 14H20M8 7h8M8 10h6" /></>,
     batches: <><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M8 2v4M16 2v4M3 9h18M8 13h3M8 16h6" /></>,
+    enrollments: <><path d="M4 5h16M4 12h16M4 19h10" /><circle cx="18" cy="19" r="3" /><path d="m16.8 19 0.8 0.8 1.7-1.8" /></>,
     attendance: <><circle cx="12" cy="12" r="9" /><path d="m8 12 2.5 2.5L16.5 9" /></>,
     assignments: <><path d="M8 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3" /><rect x="8" y="2" width="8" height="4" rx="1" /><path d="m8 13 2.2 2.2L16 10" /></>,
     announcements: <><path d="m3 11 18-7v12L3 13zM6 14l2 7h4l-2-6M21 9v4" /></>,

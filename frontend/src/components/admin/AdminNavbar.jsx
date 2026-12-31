@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../../context/useAuth.js'
+import NotificationBell from '../NotificationBell.jsx'
 
 function AdminNavbar({ title, onMenuToggle }) {
   const { user, logout } = useAuth()
@@ -40,10 +41,7 @@ function AdminNavbar({ title, onMenuToggle }) {
           <input type="search" aria-label="Search dashboard" placeholder="Search anything..." />
           <kbd>⌘ K</kbd>
         </label>
-        <button className="admin-icon-button admin-notification" type="button" aria-label="Notifications">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg>
-          <span />
-        </button>
+        <NotificationBell />
         <div className="admin-profile-wrap">
           <button className="admin-profile-button" type="button" aria-expanded={profileOpen} onClick={() => setProfileOpen((open) => !open)}>
             <span className="admin-avatar">{initials || 'A'}</span>
